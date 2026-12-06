@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>출근길 뉴스</title>
+<meta name="apple-mobile-web-app-title" content="출근길 뉴스">
+<meta name="theme-color" content="#0f2a5c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 아침 방송국 큐시트 — 짧고 단정하게, 버튼 하나가 주인공
+   IDEA: 방송 진행표(큐시트) 한 장, 맨 위에 커다란 ON AIR 버튼
+   PICTURE: 화면 상단을 채우는 원형 재생 버튼과 송출 램프
+   COLOUR and TYPE: 아침 하늘 남색 바탕 + 송출 빨강 + 흰 글자 / Gothic A1
+   LAYOUT: 한 열. 제목, 큰 버튼, 분야별 큐 목록 */
+:root{color-scheme:light dark;--bg:light-dark(#0f2a5c,#0a1630);--band:light-dark(#f6f7fb,#111c33);--ink:light-dark(#14203a,#e9eefb);--sub:light-dark(#5a6684,#9aa7c6);--red:#e8352b;--line:light-dark(#dde2ee,#22304f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--band);color:var(--ink);font:16px/1.55 "Gothic A1",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--bg);color:#fff;padding:clamp(28px,6vw,56px) max(5vw,18px) clamp(36px,7vw,64px);text-align:center}
+h1{font-size:clamp(30px,7vw,46px);line-height:1.05;margin:0 0 6px;font-weight:900;text-wrap:balance}
+.stamp{color:#b9c6e6;font-size:15px;margin:0}
+.play{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;margin-top:clamp(24px,5vw,40px);width:min(62vw,230px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff6a5f,var(--red) 55%,#b5211a);color:#fff;text-decoration:none;font-weight:900;font-size:20px;box-shadow:0 0 0 10px rgba(232,53,43,.18),0 18px 40px rgba(0,0,0,.35);transition:transform .15s}
+.play:active{transform:scale(.96)}
+.play:focus-visible{outline:3px solid #fff;outline-offset:8px}
+.play svg{width:38%;height:auto}
+.play small{font-size:14px;font-weight:700;opacity:.9}
+.lamp{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:14px;color:#d6defa}
+.lamp i{width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 10px var(--red);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.lamp i{animation:none}.play{transition:none}}
+main{max-width:640px;margin:0 auto;padding:clamp(24px,4vw,40px) max(5vw,16px) 48px}
+h2{font-size:17px;margin:0 0 12px;color:var(--sub);font-weight:700}
+ol{list-style:none;margin:0;padding:0;counter-reset:q}
+li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line);counter-increment:q}
+li::before{content:counter(q);grid-row:span 2;font-weight:900;font-size:22px;color:var(--red);width:1.6em;text-align:right;line-height:1.2}
+.cat{font-size:13px;font-weight:700;color:var(--sub)}
+li a{grid-column:2;color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:2px}
+li a:hover .t{text-decoration:underline}
+.t{font-weight:700;line-height:1.4}
+.m{font-size:13px;color:var(--sub);white-space:nowrap}
+.note{font-size:13px;color:var(--sub);margin-top:22px}
+</style>
+</head>
+<body>
+<header>
+  <h1>출근길 뉴스</h1>
+  <p class="stamp">{{STAMP}} 기준 · 지상파 리포트 {{COUNT}}개</p>
+  <a class="play" href="{{PLAY_URL}}" aria-label="뉴스 전체 이어서 재생">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M7 4.5v15a1 1 0 0 0 1.5.86l12.4-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>
+    전체 재생
+    <small>약 2분 × {{COUNT}}</small>
+  </a>
+  <div class="lamp"><i></i>경제 · 주식 · 예능 · 스포츠 · 날씨 · 정치</div>
+</header>
+<main>
+  <h2>오늘의 큐시트</h2>
+  <ol>
+{{ROWS}}
+  </ol>
+  <p class="note">KBS 9시 뉴스 · MBC 뉴스데스크 · SBS 8뉴스 유튜브 리포트 중 2분 안팎 영상을 분야별로 1개씩 매일 아침 7시에 자동으로 골라 둡니다. 버튼을 누르면 유튜브 앱에서 순서대로 이어서 재생됩니다.</p>
+</main>
+</body>
+</html>
