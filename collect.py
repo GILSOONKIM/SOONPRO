@@ -20,6 +20,7 @@ QUERIES = [
     "MBC 뉴스 정치", "MBC 뉴스 경제", "MBC 뉴스 증시", "MBC 뉴스 연예", "MBC 뉴스 스포츠", "MBC 날씨",
     "SBS 뉴스 정치", "SBS 뉴스 경제", "SBS 뉴스 증시", "SBS 연예뉴스", "SBS 뉴스 스포츠", "SBS 날씨",
     "코스피 마감 뉴스", "뉴욕증시 뉴스", "예능 뉴스",
+    "비트코인 뉴스", "가상자산 뉴스", "코인 시세 뉴스",
 ]
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
