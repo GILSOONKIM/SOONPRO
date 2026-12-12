@@ -1,818 +1,434 @@
 [
  {
-  "id": "OL8qPWIrNeM",
-  "title": "AI 연구도 ‘척척’…차세대 ‘슈퍼컴’ 뜬다 [9시 뉴스] / KBS 2026.12.11.",
+  "id": "duAaSwwjbSA",
+  "title": "풀무원 57만 명 정보 유출…현관 ‘비번’까지 [9시 뉴스] / KBS 2026.12.12.",
+  "channel": "KBS News",
+  "length": "0:50",
+  "sec": 50,
+  "ago": "9시간 전"
+ },
+ {
+  "id": "_VW8-5L1yXI",
+  "title": "국힘 “청문회서 무능 노출”…민주 “흠 없다던 후보까지 볼모?” [9시 뉴스] / KBS 2026.12.12.",
+  "channel": "KBS News",
+  "length": "1:56",
+  "sec": 116,
+  "ago": "9시간 전"
+ },
+ {
+  "id": "JA0w1B7z2d4",
+  "title": "독감 유행 언제 끝나나…입원환자 7년 만에 최다 [9시 뉴스] / KBS 2026.12.12.",
+  "channel": "KBS News",
+  "length": "1:55",
+  "sec": 115,
+  "ago": "9시간 전"
+ },
+ {
+  "id": "I1qrX-f8tgM",
+  "title": "“가족의 모습은 달라져도”…가족의 의미 되새기는 ‘미세스 다웃파이어’ [9시 뉴스] / KBS 2026.12.12.",
+  "channel": "KBS News",
+  "length": "2:05",
+  "sec": 125,
+  "ago": "9시간 전"
+ },
+ {
+  "id": "Z35EyK9YlUE",
+  "title": "AI 비서 논란…“전화 공해” vs “장애인 도움” [9시 뉴스] [AI:너머] / KBS 2026.12.12.",
+  "channel": "KBS News",
+  "length": "2:43",
+  "sec": 163,
+  "ago": "9시간 전"
+ },
+ {
+  "id": "1YFS2xu2mOg",
+  "title": "무기 자립 꿈꾸는 베트남…K-방산 ‘맞춤형 협력’ 모색 [9시 뉴스] / KBS 2026.12.12.",
+  "channel": "KBS News",
+  "length": "2:00",
+  "sec": 120,
+  "ago": "9시간 전"
+ },
+ {
+  "id": "7VUCyOmh7mc",
+  "title": "연말 휴전 동의했지만…러시아 ‘대공습’에 민간인 수십 명 희생 [9시 뉴스] / KBS 2026.12.12.",
   "channel": "KBS News",
   "length": "2:09",
   "sec": 129,
   "ago": "9시간 전"
  },
  {
-  "id": "AsnutWUjNu0",
-  "title": "강유정 청문회…스쿨존·후원금 ‘내로남불’ 공방 [9시 뉴스] / KBS 2026.12.11.",
+  "id": "9-BpUN9qv08",
+  "title": "학교 안전 배움터 지킴이…열악한 처우에 법적 한계 / KBS 2026.12.11.",
   "channel": "KBS News",
   "length": "2:04",
   "sec": 124,
-  "ago": "9시간 전"
+  "ago": "19시간 전"
  },
  {
-  "id": "Nh_fTIc-UPQ",
-  "title": "“결과보다 중요한 건 스스로 떳떳한 과정”…수능 만점자가 전한 이야기 [9시 뉴스] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:51",
-  "sec": 111,
-  "ago": "9시간 전"
- },
- {
-  "id": "Q8h7LuT0djc",
-  "title": "AI가 바꾸는 전력망…전력손실 줄이는 기술 경쟁 [9시 뉴스] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:57",
-  "sec": 117,
-  "ago": "9시간 전"
- },
- {
-  "id": "u6IbJ1jELMQ",
-  "title": "벤투의 ‘평균 임기’ 1.4년…‘클럽 잔혹사’ 끝낼까? [9시 뉴스] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "2:13",
-  "sec": 133,
-  "ago": "9시간 전"
- },
- {
-  "id": "ZT7BV2dVrDo",
-  "title": "“흉악범죄 소년범에 종신형 선고”…트럼프, 행정명령 서명 [9시 뉴스] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "2:08",
-  "sec": 128,
-  "ago": "9시간 전"
- },
- {
-  "id": "mmTHIlgz8NI",
-  "title": "기름값 리터당 60원 인하…휘발유 1,724원·경유 1,713원 [9시 뉴스] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "2:01",
-  "sec": 121,
-  "ago": "9시간 전"
- },
- {
-  "id": "W-UxnnbywZQ",
-  "title": "못 믿을 ‘무알코올’…헷갈리는 용어도 문제 [9시 뉴스] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:57",
-  "sec": 117,
-  "ago": "9시간 전"
- },
- {
-  "id": "SsFm2EdaF0U",
-  "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안 [9시 뉴스] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:58",
-  "sec": 118,
-  "ago": "9시간 전"
- },
- {
-  "id": "RW_iqa59v1I",
-  "title": "여, 탄핵심판 준비 잰걸음…“조희대 담화는 변명” 재반박도 [9시 뉴스] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "2:06",
-  "sec": 126,
-  "ago": "9시간 전"
- },
- {
-  "id": "ZEWiKSeIIAw",
-  "title": "2km 도주한 음주 운전자…차량 버리고 뛰다 붙잡혀 [9시 뉴스] / KBS 2026.12.11.",
+  "id": "PVeBQPvY7gk",
+  "title": "미 무역대표, 한국 자동차 기업 정조준…“중국 부품 세탁” [9시 뉴스] / KBS 2026.12.12.",
   "channel": "KBS News",
   "length": "1:52",
   "sec": 112,
   "ago": "9시간 전"
  },
  {
-  "id": "FFsN9ohn3j4",
-  "title": "새벽까지 한준호 청문회…여 “신상 털기”라 했지만, 진보야당들 “사퇴해야” [9시 뉴스] / KBS 2026.12.11.",
+  "id": "KSp_YbFNrbQ",
+  "title": "내일(13일) 남부·동해안 또다시 눈비…강원 산지 최대 30cm 대설 [9시 뉴스] / KBS 2026.12.12.",
+  "channel": "KBS News",
+  "length": "1:58",
+  "sec": 118,
+  "ago": "9시간 전"
+ },
+ {
+  "id": "Rnfiggk38WA",
+  "title": "광주, 가까스로 1부 잔류 성공…이랜드는 승격 문턱서 또 좌절 [9시 뉴스] / KBS 2026.12.12.",
+  "channel": "KBS News",
+  "length": "2:01",
+  "sec": 121,
+  "ago": "9시간 전"
+ },
+ {
+  "id": "8tpPKaei9kY",
+  "title": "도심엔 크리스마스트리…벌써 연말 성탄절 분위기 [9시 뉴스] / KBS 2026.12.12.",
   "channel": "KBS News",
   "length": "1:57",
   "sec": 117,
   "ago": "9시간 전"
  },
  {
-  "id": "lz0zbLoyHVw",
-  "title": "“참담”에 “비통한 심정”…대법원, 대행 체제 전환 [9시 뉴스] / KBS 2026.12.11.",
+  "id": "Brg9CXXNp4A",
+  "title": "탄핵안 가결 첫 주말…“당장 기각해야”·“겁박 멈춰야” [9시 뉴스] / KBS 2026.12.12.",
   "channel": "KBS News",
-  "length": "2:04",
-  "sec": 124,
-  "ago": "9시간 전"
- },
- {
-  "id": "Ls-ylp2CHNM",
-  "title": "‘LG전자 흉기난동 2명 부상’ 협력업체 직원, 1심 징역 8년 [9시 뉴스] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:46",
-  "sec": 106,
-  "ago": "9시간 전"
- },
- {
-  "id": "FNYtyV0kfUg",
-  "title": "[날씨] 구름 걷히며 기온 '뚝'‥내일 아침 서울 영하 1도 (2026.12.11/뉴스데스크/MBC)",
-  "channel": "MBCNEWS",
-  "length": "1:33",
-  "sec": 93,
+  "length": "2:15",
+  "sec": 135,
   "ago": "10시간 전"
  },
  {
-  "id": "czHlrmNQbek",
-  "title": "\"골수 기증했다\"‥거짓말 수습하려던 청문회서 또 '논란' (2026.12.11/뉴스데스크/MBC)",
+  "id": "hrW1zBGfAtk",
+  "title": "'공립'에만 몰린 특수학급? 사립학교 설치는 단 3% (2026.12.12/뉴스데스크/MBC)",
   "channel": "MBCNEWS",
+  "length": "2:19",
+  "sec": 139,
+  "ago": "10시간 전"
+ },
+ {
+  "id": "v3wqa_q2SWM",
+  "title": "[자막뉴스] 최고 형량 '태형 200대' 공개.. 고통에 비명 \"쉬었다 다시\" (MBC뉴스)",
+  "channel": "MBCNEWS",
+  "length": "2:01",
+  "sec": 121,
+  "ago": "21시간 전"
+ },
+ {
+  "id": "zZ4nw8FicSg",
+  "title": "\"삐삐 감시에 지하주차장 책상까지\"‥회장은 침묵 (2026.12.12/뉴스투데이/MBC)",
+  "channel": "MBCNEWS",
+  "length": "1:55",
+  "sec": 115,
+  "ago": "23시간 전"
+ },
+ {
+  "id": "rd-5PHeuaMA",
+  "title": "\"울먹이는 수험생 도우려다\"‥아찔한 고속도로 정차 (2026.12.11/뉴스데스크/춘천MBC)",
+  "channel": "MBCNEWS",
+  "length": "1:47",
+  "sec": 107,
+  "ago": "15시간 전"
+ },
+ {
+  "id": "UdB9lvd5jbs",
+  "title": "'한준호 적합' 17% 그쳐‥청와대 임명 강행하나 (2026.12.12/뉴스투데이/MBC)",
+  "channel": "MBCNEWS",
+  "length": "2:01",
+  "sec": 121,
+  "ago": "23시간 전"
+ },
+ {
+  "id": "8QkZtBd3B88",
+  "title": "\"형님, 한준호입니다\" 당내 사과‥\"지명 철회해야\" (2026.12.12/12MBC뉴스)",
+  "channel": "MBCNEWS",
+  "length": "2:04",
+  "sec": 124,
+  "ago": "19시간 전"
+ },
+ {
+  "id": "6cMtKUlNMYE",
+  "title": "내년 수출 전망 '흐림'‥ 석유 '암울' (2026.12.11/뉴스데스크/울산MBC)",
+  "channel": "MBCNEWS",
+  "length": "2:14",
+  "sec": 134,
+  "ago": "15시간 전"
+ },
+ {
+  "id": "TTzlbKWQIiE",
+  "title": "\"형님, 한준호입니다\" 문자에 \"자리 구걸\"..민주, 여론 촉각 / SBS 8뉴스",
+  "channel": "SBS 뉴스",
+  "length": "2:41",
+  "sec": 161,
+  "ago": "10시간 전"
+ },
+ {
+  "id": "XZD0X8FN5WE",
+  "title": "[날씨/XR] '쌀쌀'한 주말 계속..곳곳 비·눈 쏟아져 / SBS 8뉴스",
+  "channel": "SBS 뉴스",
+  "length": "1:38",
+  "sec": 98,
+  "ago": "10시간 전"
+ },
+ {
+  "id": "T_8yZYvvZkk",
+  "title": "풀무원도 개인정보 '탈탈'..\"외계인도 알겠는데\" 구제는 '셀프'? / SBS 8뉴스",
+  "channel": "SBS 뉴스",
+  "length": "2:24",
+  "sec": 144,
+  "ago": "10시간 전"
+ },
+ {
+  "id": "TMkl_UnFpIw",
+  "title": "서울의 밤 '반짝' 켜졌다..'역대 최장' 겨울 축제 개막 / SBS 8뉴스",
+  "channel": "SBS 뉴스",
+  "length": "2:10",
+  "sec": 130,
+  "ago": "10시간 전"
+ },
+ {
+  "id": "waTqkTiivSU",
+  "title": "국힘, 울산서 규탄대회..민주, 탄핵 당위성 강조 / SBS 8뉴스",
+  "channel": "SBS 뉴스",
+  "length": "2:38",
+  "sec": 158,
+  "ago": "10시간 전"
+ },
+ {
+  "id": "dMBs0zuIL_s",
+  "title": "핵심 광물 확보 전쟁..폐자원까지 '빗장' / SBS 8뉴스",
+  "channel": "SBS 뉴스",
   "length": "2:32",
   "sec": 152,
   "ago": "10시간 전"
  },
  {
-  "id": "0ew1l2IOuVE",
-  "title": "골목길서 급가속 돌진‥행인 3명 사상 (2026.12.12/뉴스25/MBC)",
-  "channel": "MBCNEWS",
-  "length": "1:46",
-  "sec": 106,
-  "ago": "5시간 전"
- },
- {
-  "id": "bO_o3ES8nNc",
-  "title": "또 '검은 금요일'‥AI 센터 '돈 가뭄'에 휘청 (2026.12.11/뉴스데스크/MBC)",
-  "channel": "MBCNEWS",
-  "length": "2:16",
-  "sec": 136,
-  "ago": "10시간 전"
- },
- {
-  "id": "xE3NLAE_y4w",
-  "title": "'AI의 모순'이 시대정신‥올해의 인물은 '속도조절론자' (2026.12.11/뉴스데스크/MBC)",
-  "channel": "MBCNEWS",
-  "length": "2:21",
-  "sec": 141,
-  "ago": "10시간 전"
- },
- {
-  "id": "L8drufSKRco",
-  "title": "불리해질 때마다 '말 바꾸기'..한준호, 청문회서 또 / SBS 8뉴스",
-  "channel": "SBS 뉴스",
-  "length": "3:00",
-  "sec": 180,
-  "ago": "10시간 전"
- },
- {
-  "id": "P6uL3XOlQt0",
-  "title": "[날씨/XR] 주말 아침 영하권 추위..옷차림 유의 / SBS 8뉴스",
-  "channel": "SBS 뉴스",
-  "length": "1:35",
-  "sec": 95,
-  "ago": "9시간 전"
- },
- {
-  "id": "Cc-s3B3IQgs",
-  "title": "코스피 전 업종이 하락했다..외국인 투매에 도로 5천피 / SBS 8뉴스",
-  "channel": "SBS 뉴스",
-  "length": "2:26",
-  "sec": 146,
-  "ago": "9시간 전"
- },
- {
-  "id": "z_VvTyGZ8Ik",
-  "title": "\"참담한 심정\" 입장 밝혔다..법관들은 추가 행동 예고 / SBS 8뉴스",
-  "channel": "SBS 뉴스",
-  "length": "2:33",
-  "sec": 153,
-  "ago": "11시간 전"
- },
- {
-  "id": "PTohSbuvaPc",
-  "title": "해열제 먹어도 '40도' 이상..고령층 사망자 늘었다 / SBS 8뉴스",
-  "channel": "SBS 뉴스",
-  "length": "2:00",
-  "sec": 120,
-  "ago": "9시간 전"
- },
- {
-  "id": "7Emij7N_GBM",
-  "title": "\"우리랑 같이 일해볼래?\"..38년 이어온 '장안파' 검거 / SBS 8뉴스",
-  "channel": "SBS 뉴스",
-  "length": "2:00",
-  "sec": 120,
-  "ago": "9시간 전"
- },
- {
-  "id": "SuA7Mzauh8I",
-  "title": "6가지 탄핵 사유 '신경전'..핵심 쟁점 따져봤더니 / SBS 8뉴스",
-  "channel": "SBS 뉴스",
-  "length": "2:35",
-  "sec": 155,
-  "ago": "10시간 전"
- },
- {
-  "id": "MZb6ev9PKC4",
-  "title": "[단독] 초인종에 문 열자 덮쳤다..무참히 당했는데 \"쌍방폭행\" / SBS 8뉴스",
-  "channel": "SBS 뉴스",
-  "length": "2:44",
-  "sec": 164,
-  "ago": "9시간 전"
- },
- {
-  "id": "YoeB--wiwJg",
-  "title": "12월 강수량 역대 1위..잠시 그쳤지만 주말 남부 또 '비' / SBS 8뉴스",
-  "channel": "SBS 뉴스",
-  "length": "2:04",
-  "sec": 124,
-  "ago": "9시간 전"
- },
- {
-  "id": "s31rxw2TUTQ",
-  "title": "조희대 탄핵 주심재판관 지정…\"임기 전 선고되나\" 묻자 / SBS 8뉴스",
-  "channel": "SBS 뉴스",
-  "length": "2:34",
-  "sec": 154,
-  "ago": "11시간 전"
- },
- {
-  "id": "JFRFMsYV4rA",
-  "title": "\"도살자의 최후\" 이란의 조롱..이스라엘 '정권 교체' / SBS 8뉴스",
-  "channel": "SBS 뉴스",
-  "length": "2:30",
-  "sec": 150,
-  "ago": "9시간 전"
- },
- {
-  "id": "mZ4tssv1P00",
-  "title": "이 대통령 “주식시장 너무 급격하게 올라 조정…여전히 저평가 정상화해야” / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "2:21",
-  "sec": 141,
-  "ago": "23시간 전"
- },
- {
-  "id": "Dqead7eHbzU",
-  "title": "[날씨] 주말, 다시 찬바람…내륙 중심 0도 안팎 / KBS 2026.12.12.",
-  "channel": "KBS News",
-  "length": "1:41",
-  "sec": 101,
-  "ago": "28분 전"
- },
- {
-  "id": "-MpW82Snb88",
-  "title": "처절한 K-누아르, ‘청어’…실리콘밸리 희대의 사기꾼, ‘유 캔 씨 에브리씽’ [개봉영화] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "2:48",
-  "sec": 168,
-  "ago": "23시간 전"
- },
- {
-  "id": "v3uBPasQ_Wk",
-  "title": "‘어벤져스’·‘듄’ 다음 주 동시 개봉…‘듄스데이’ 신조어도 [잇슈 컬처] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:33",
-  "sec": 93,
-  "ago": "17시간 전"
- },
- {
-  "id": "5-z3iW69X9I",
-  "title": "고 이호재 마지막 연극 재개…후배 남기애 출연 [잇슈 컬처] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:23",
-  "sec": 83,
-  "ago": "16시간 전"
- },
- {
-  "id": "56nSRkh48eA",
-  "title": "장난감 자동차타고  800km, 미국 6개 주 횡단 기네스 신기록 [잇슈 SNS] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:50",
-  "sec": 110,
-  "ago": "15시간 전"
- },
- {
-  "id": "1NJCDG2CBMY",
-  "title": "“한국이 중국 부품 세탁해 판매”…미 무역대표, ‘표적 관세’ 정조준 / KBS 2026.12.12.",
-  "channel": "KBS News",
-  "length": "2:05",
-  "sec": 125,
-  "ago": "29분 전"
- },
- {
-  "id": "15TPhMNlujI",
-  "title": "푸틴 회견 직후 우크라 대공습…트럼프 “푸틴, 연말 연초 휴전 동의” / KBS 2026.12.12.",
-  "channel": "KBS News",
-  "length": "2:11",
-  "sec": 131,
-  "ago": "27분 전"
- },
- {
-  "id": "vYs8FA2lpBA",
-  "title": "\"골수기증 아니다\"‥'청와대 소통' 문자 논란 (2026.12.11/뉴스투데이/MBC)",
-  "channel": "MBCNEWS",
-  "length": "2:17",
-  "sec": 137,
-  "ago": "23시간 전"
- },
- {
-  "id": "VGkytv44Lvo",
-  "title": "방사선사가 주사액에 락스‥\"병원장에 불만\" (2026.12.11/뉴스투데이/MBC)",
-  "channel": "MBCNEWS",
-  "length": "1:37",
-  "sec": 97,
-  "ago": "23시간 전"
- },
- {
-  "id": "ranr-AYLznY",
-  "title": "비 그치고 주말 기온 '뚝'‥다음 주 눈·비 (2026.12.11/뉴스투데이/MBC)",
-  "channel": "MBCNEWS",
-  "length": "2:03",
-  "sec": 123,
-  "ago": "23시간 전"
- },
- {
-  "id": "6S-Skzqi5gE",
-  "title": "마운자로 원정 처방 본격 실태조사‥대응 시사 (2026.12.09/뉴스투데이/MBC)",
-  "channel": "MBCNEWS",
-  "length": "1:52",
-  "sec": 112,
-  "ago": "14시간 전"
- },
- {
-  "id": "D3DImsiTHb8",
-  "title": "[문화연예 플러스] '오징어 게임' 돌아온다‥스파이스 걸스 등 출연 (2026.12.11/뉴스투데이/MBC)",
-  "channel": "MBCNEWS",
-  "length": "0:54",
-  "sec": 54,
-  "ago": "23시간 전"
- },
- {
-  "id": "bGj6x-HlQZY",
-  "title": "뉴욕증시 3%대 급락..트럼프 \"금리 정책 미쳤다\" / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "2:16",
-  "sec": 136,
-  "ago": "23시간 전"
- },
- {
-  "id": "_dszan3DRD8",
-  "title": "비 오는 새벽 4시 맥도날드 '오픈런'..'치이카와'가 뭐길래? / 뉴스딱 / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "1:06",
-  "sec": 66,
-  "ago": "21시간 전"
- },
- {
-  "id": "-vlLoyltFO0",
-  "title": "\"뭔가 이상한데\" 보닛 열었더니 '펑'..피하지 않고 지켰다 / 모닝 핫토픽 / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "1:29",
-  "sec": 89,
-  "ago": "21시간 전"
- },
- {
-  "id": "7WEBYbrmw3Q",
-  "title": "\"60만 원 간신히 버는데\"..국민연금만 '9만 원' 부과? / 모닝 핫토픽 / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "1:26",
-  "sec": 86,
-  "ago": "21시간 전"
- },
- {
-  "id": "K5Gzn0rZbyw",
-  "title": "\"시대가 이런데 경력이 무슨 소용\"..청년층 덮친 'AI 우울증' / 알찬뉴스 / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "1:09",
-  "sec": 69,
-  "ago": "21시간 전"
- },
- {
-  "id": "9QiQGvzFwOg",
-  "title": "'크리스마스 케이크'는 옛말?..1위 차지한 '실속' 메뉴 / 알찬뉴스 / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "1:10",
-  "sec": 70,
-  "ago": "21시간 전"
- },
- {
-  "id": "eGKjS0Gq1Yg",
-  "title": "2천만 인기 '토스트 알바'..이젠 직접 해볼 수 있다? / 모닝 핫토픽 / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "1:43",
-  "sec": 103,
-  "ago": "21시간 전"
- },
- {
-  "id": "vOF3WsU0I0U",
-  "title": "'19년만' 역대급 엔저..환율 더 내릴까 / 알찬뉴스 / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "0:58",
-  "sec": 58,
-  "ago": "21시간 전"
- },
- {
-  "id": "m_F3WkHRtZ8",
-  "title": "신동 '테슬라 불법 개조 소개'..논란 일자 결국 사과 / 굿모닝연예 / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "1:07",
-  "sec": 67,
-  "ago": "22시간 전"
- },
- {
-  "id": "5ygaBB51_HY",
-  "title": "'쾅' 사고에 '양복' 남성들 우르르..도로 한복판서 응급처치? \"천운이다\" / 뉴스딱 / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "1:08",
-  "sec": 68,
-  "ago": "21시간 전"
- },
- {
-  "id": "QcAdJsLqBE0",
-  "title": "\"지방 사는 어머니 위해서\" 딸 부탁에..너도나도 '인증샷' 효도 / 뉴스딱 / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "1:33",
-  "sec": 93,
-  "ago": "21시간 전"
- },
- {
-  "id": "lKzPNTeO1eY",
-  "title": "박진영, 5천100만 원 기부..독립 유공자 후손들 위해 / 굿모닝연예 / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "1:03",
-  "sec": 63,
-  "ago": "22시간 전"
- },
- {
-  "id": "FISPYgS5eGo",
-  "title": "\"퇴근 후 데리러 오나요? \"네??\"..요즘 핫한 '성인 태권도' 직접 가봄 / SBS / 현장영상",
+  "id": "pY_VSMUywFQ",
+  "title": "미국 \"한국이 중국산 부품 세탁\"..'한국 겨냥' 대체 왜? / SBS 8뉴스",
   "channel": "SBS 뉴스",
   "length": "2:18",
   "sec": 138,
+  "ago": "10시간 전"
+ },
+ {
+  "id": "PkBG2jvlxZo",
+  "title": "집 앞 가더니 \"돈 안 받아요\"..배달 시켰다가 '감동 쓰나미' / SBS / 모아보는 뉴스",
+  "channel": "SBS 뉴스",
+  "length": "3:08",
+  "sec": 188,
   "ago": "13시간 전"
  },
  {
-  "id": "SvxW3nPyDw8",
-  "title": "3대 지수 3% 안팎 급락..데이터센터 투자에 제동 / 글로벌 마켓시황 / SBS 모닝와이드",
+  "id": "tifYcZnan2I",
+  "title": "[날씨] 전국 맑고 쌀쌀..동해안 너울성 파도 유의 / SBS",
   "channel": "SBS 뉴스",
-  "length": "2:54",
-  "sec": 174,
-  "ago": "23시간 전"
+  "length": "1:13",
+  "sec": 73,
+  "ago": "18시간 전"
  },
  {
-  "id": "Nmjsm4tkUyI",
-  "title": "뉴욕 지하철서 또 '혐오 범죄'?..몽둥이 휘두르며 욕설 퍼부은 흑인 남성 / 모닝 핫토픽 / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "1:14",
-  "sec": 74,
-  "ago": "21시간 전"
- },
- {
-  "id": "9Ud7fHoqx0U",
-  "title": "강금실 “취임하면 방미부터…국보법 폐지 말한 적 없어” / KBS 2026.12.11.",
+  "id": "t6PVZH67DWc",
+  "title": "구겐하임 아부다비 개관…반경 2km안 루브르, 자연사박물관까지 / KBS 2026.12.12.",
   "channel": "KBS News",
   "length": "2:10",
   "sec": 130,
-  "ago": "13시간 전"
- },
- {
-  "id": "RjM5s7U4TB8",
-  "title": "새벽까지 한준호 청문회…여 “신상 털기”라 했지만, 진보야당들 “사퇴해야” / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:58",
-  "sec": 118,
   "ago": "11시간 전"
  },
  {
-  "id": "vWWYZOvtCBU",
-  "title": "[자막뉴스] \"받은 적 없다\"더니 보도되자…부랴부랴 자진 신고한 간부 / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:45",
-  "sec": 105,
-  "ago": "15시간 전"
- },
- {
-  "id": "VLPLMMHL9IQ",
-  "title": "2km 도주한 음주 운전자…차량 버리고 뛰다 붙잡혀 / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:53",
-  "sec": 113,
-  "ago": "11시간 전"
- },
- {
-  "id": "lP9YpaSXi6M",
-  "title": "[날씨] 주말, 아침 추위…밤사이 내륙 곳곳 짙은 안개 / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:42",
-  "sec": 102,
-  "ago": "9시간 전"
- },
- {
-  "id": "6pi4Wh5mNLY",
-  "title": "‘취약세대’의 고통…취업 뚫어도 AI 도전 ‘신음’ / KBS 2026.12.10.",
-  "channel": "KBS News",
-  "length": "2:30",
-  "sec": 150,
-  "ago": "22시간 전"
- },
- {
-  "id": "bYn10pIBNlg",
-  "title": "추가 긴축·AI 불안감에 뉴욕증시 급락…트럼프 “연준 때문” [9시 뉴스] / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "2:01",
-  "sec": 121,
-  "ago": "9시간 전"
- },
- {
-  "id": "Kxdet0JCcn8",
-  "title": "“농작물 수확 포기”…잦은 비에 농민 ‘울상’ [이슈집중] / KBS 2026.12.10.",
-  "channel": "KBS News",
-  "length": "2:02",
-  "sec": 122,
-  "ago": "19시간 전"
- },
- {
-  "id": "HbwylrfqrcQ",
-  "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안 / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:57",
-  "sec": 117,
-  "ago": "11시간 전"
- },
- {
-  "id": "YOtdQx2MRy4",
-  "title": "추가 긴축·AI 투자 불안에 뉴욕증시 급락…트럼프 “금리 인상 탓” / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "2:03",
-  "sec": 123,
+  "id": "--BNrguRo9s",
+  "title": "\"매우 부적절\"‥'우회 파병' 주장에 정면 반박 (2026.12.12/뉴스투데이/MBC)",
+  "channel": "MBCNEWS",
+  "length": "2:06",
+  "sec": 126,
   "ago": "23시간 전"
  },
  {
-  "id": "62qRhwLby7g",
-  "title": "코스피 5%대 급락…미국발 불안에 종일 하락세 / KBS 2026.12.11.",
-  "channel": "KBS News",
+  "id": "x9Nd9XYDhbg",
+  "title": "강금실 \"미국과 많은 교류‥취임하면 방미부터\" (2026.12.12/뉴스투데이/MBC)",
+  "channel": "MBCNEWS",
+  "length": "2:10",
+  "sec": 130,
+  "ago": "23시간 전"
+ },
+ {
+  "id": "Lp8ynFrmWKY",
+  "title": "\"신속하게 심리\"‥'조희대 탄핵심판' 주심은? (2026.12.12/뉴스투데이/MBC)",
+  "channel": "MBCNEWS",
   "length": "2:08",
   "sec": 128,
-  "ago": "13시간 전"
- },
- {
-  "id": "Y4UuEzi4yR4",
-  "title": "‘찐 고딩’ 송정민, 데뷔전에서 이런 토스를? / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "3:09",
-  "sec": 189,
-  "ago": "15시간 전"
- },
- {
-  "id": "jZuI0zjaIUY",
-  "title": "[날씨] 눈, 비 그쳐…내일(12일) 아침 추워져 / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:09",
-  "sec": 69,
-  "ago": "18시간 전"
- },
- {
-  "id": "uCfMZJat4RM",
-  "title": "[날씨] 비·눈 모두 그쳐…내일(12일)부터 점차 추워져 / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:37",
-  "sec": 97,
-  "ago": "21시간 전"
- },
- {
-  "id": "ubyMaxUZxCM",
-  "title": "[날씨] 내일(12일) 아침, 영하권 추위…서울 영하 1도 / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:21",
-  "sec": 81,
-  "ago": "13시간 전"
- },
- {
-  "id": "pWKhMQDyLQ4",
-  "title": "[자막뉴스] 치워도 돌아서면 또 눈밭…80cm 폭설에 고립된 산간마을 / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:49",
-  "sec": 109,
-  "ago": "18시간 전"
- },
- {
-  "id": "CHFHktMxHYE",
-  "title": "[자막뉴스] \"옷도 안 사고 여행도 안 가요\" 처참한 수준의 자영업 근황 / KBS 2026.12.11.",
-  "channel": "KBS News",
-  "length": "1:55",
-  "sec": 115,
-  "ago": "16시간 전"
- },
- {
-  "id": "ccA-H0CSGMA",
-  "title": "대설에 눈 대신 비…겨울철 ‘이상 기후’ 왜? [이슈집중] / KBS 2026.12.10.",
-  "channel": "KBS News",
-  "length": "1:48",
-  "sec": 108,
-  "ago": "20시간 전"
- },
- {
-  "id": "cSHAcifh94o",
-  "title": "이탈표 8표에 지도부 '당혹'‥\"후폭풍 우려\" 내부 목소리도 (2026.12.11/뉴스데스크/MBC)",
-  "channel": "MBCNEWS",
-  "length": "1:59",
-  "sec": 119,
-  "ago": "11시간 전"
- },
- {
-  "id": "8MI2eyZI5Cw",
-  "title": "\"취할 리 없는데 취했다\"‥'무알코올'이라더니 114건 거짓 광고 (2026.12.11/뉴스데스크/MBC)",
-  "channel": "MBCNEWS",
-  "length": "1:55",
-  "sec": 115,
-  "ago": "10시간 전"
- },
- {
-  "id": "hbNpaQpc0Wo",
-  "title": "[뉴스 '꾹'] '구속 기각' 뒤 법정서 만났다..눈빛 쏜 은현장 '직접 발언' (2026.12.11/MBC뉴스)",
-  "channel": "MBCNEWS",
-  "length": "2:47",
-  "sec": 167,
-  "ago": "19시간 전"
- },
- {
-  "id": "scxxKGcvRvk",
-  "title": "[뉴스 '꾹'] '돌돌 말린 천' 슥 살벌 형님..'업소 와장창' 덜미 조직 박살 (2026.12.11/MBC뉴스)",
-  "channel": "MBCNEWS",
-  "length": "2:47",
-  "sec": 167,
-  "ago": "13시간 전"
- },
- {
-  "id": "zyeH1eOZihI",
-  "title": "AI 불안에 또 '검은 금요일'‥코스피 5%대 급락 (2026.12.11/5시뉴스와경제/MBC)",
-  "channel": "MBCNEWS",
-  "length": "1:42",
-  "sec": 102,
-  "ago": "13시간 전"
- },
- {
-  "id": "y_jw2gV4H20",
-  "title": "또 '검은 금요일'‥AI 센터 '돈가뭄'에 휘청 (2026.12.12/뉴스25/MBC)",
-  "channel": "MBCNEWS",
-  "length": "2:00",
-  "sec": 120,
-  "ago": "5시간 전"
- },
- {
-  "id": "NBP4QpVxXDs",
-  "title": "'AI 투자 우려'에 코스피 하락‥한때 '매도 사이드카' (2026.12.11/뉴스외전/MBC)",
-  "channel": "MBCNEWS",
-  "length": "1:51",
-  "sec": 111,
-  "ago": "15시간 전"
- },
- {
-  "id": "LFL_gNZ_oW0",
-  "title": "물가 오름세 둔화에도 공포 여전‥뉴욕 증시 '흔들' (2026.12.11/뉴스투데이/MBC)",
-  "channel": "MBCNEWS",
-  "length": "1:52",
-  "sec": 112,
   "ago": "23시간 전"
  },
  {
-  "id": "zsGhYzDnUho",
-  "title": "뉴욕증시, AI 불안·긴축 우려에 일제히 급락‥다우 3.1%↓ (2026.12.11/뉴스투데이/MBC)",
+  "id": "YWHbsIthTBc",
+  "title": "유엔 연단 오른 TXT \"아이들 목소리에 답해야\" (2026.12.12/뉴스투데이/MBC)",
   "channel": "MBCNEWS",
-  "length": "1:31",
-  "sec": 91,
+  "length": "1:19",
+  "sec": 79,
   "ago": "23시간 전"
  },
  {
-  "id": "CKkopj62roI",
-  "title": "미국발 '긴축 공포'에 코스피 급락‥매도 사이드카 (2026.12.11/12MBC뉴스)",
+  "id": "wnTLDc98QVs",
+  "title": "[자막뉴스] 청결 깜놀 '자기 일에 진심'.. '이순채 15분' 나비 효과 (MBC뉴스)",
   "channel": "MBCNEWS",
-  "length": "1:41",
-  "sec": 101,
-  "ago": "18시간 전"
- },
- {
-  "id": "_s5L1cypxKE",
-  "title": "[문화연예 플러스] 테슬라 후진 경고음 껐다가‥신동, 결국 사과 (2026.12.11/뉴스투데이/MBC)",
-  "channel": "MBCNEWS",
-  "length": "1:00",
-  "sec": 60,
-  "ago": "23시간 전"
- },
- {
-  "id": "v61Hx8YL0q0",
-  "title": "[문화연예 플러스] 틱톡이 뽑은 올해의 순간 톱 5‥BTS 뷔 'K팝 유일' (2026.12.11/뉴스투데이/MBC)",
-  "channel": "MBCNEWS",
-  "length": "0:56",
-  "sec": 56,
-  "ago": "23시간 전"
- },
- {
-  "id": "dC9uzEaOuZA",
-  "title": "'재계약' 네일의 독특한 부탁‥'제 연봉 깎아주세요' (2026.12.11/뉴스데스크/MBC)",
-  "channel": "MBCNEWS",
-  "length": "0:55",
-  "sec": 55,
-  "ago": "10시간 전"
- },
- {
-  "id": "9Y3oTGJKSmU",
-  "title": "\"새벽 4시부터 줄 서\"‥햄버거 장난감 왜 난리? (2026.12.11/뉴스투데이/MBC)",
-  "channel": "MBCNEWS",
-  "length": "1:49",
-  "sec": 109,
-  "ago": "1일 전"
- },
- {
-  "id": "NMjyVF0IRF0",
-  "title": "강금실·강유정 청문회 시작..여야 격돌 2차전 / SBS 12시뉴스",
-  "channel": "SBS 뉴스",
-  "length": "2:21",
-  "sec": 141,
-  "ago": "18시간 전"
- },
- {
-  "id": "zb-xMVAxuww",
-  "title": "조국혁신당, 한준호 사퇴 공식요구..\"정직·신뢰성 큰 의문\" / SBS 12시뉴스",
-  "channel": "SBS 뉴스",
-  "length": "0:52",
-  "sec": 52,
-  "ago": "18시간 전"
- },
- {
-  "id": "AYqwFNQSRRY",
-  "title": "한준호 장관직 '적합' 17%로 '부적합' 1/3 수준..낙마한 이혜훈 16%와 비슷 / SBS / 자막뉴스",
-  "channel": "SBS 뉴스",
   "length": "1:57",
   "sec": 117,
   "ago": "15시간 전"
  },
  {
-  "id": "4eGIezVyqGM",
-  "title": "한준호에 '잘하고 계신다', 청와대 대변인실 누구? / SBS / 자막뉴스",
+  "id": "5plmPtMF6Dk",
+  "title": "[모닝와이드] 오늘의 주요뉴스 / SBS",
   "channel": "SBS 뉴스",
-  "length": "1:53",
-  "sec": 113,
-  "ago": "20시간 전"
+  "length": "1:06",
+  "sec": 66,
+  "ago": "23시간 전"
  },
  {
-  "id": "g5I73A1v30w",
-  "title": "한준호 논란에..이 대통령 \"거짓말은 습관이죠?\" 글까지 소환 / SBS / 자막뉴스",
+  "id": "OQsO0XZwihg",
+  "title": "'조희대 탄핵' 주심 재판관 지정..\"사건 검토 착수\" / SBS",
   "channel": "SBS 뉴스",
-  "length": "1:42",
-  "sec": 102,
-  "ago": "15시간 전"
+  "length": "2:35",
+  "sec": 155,
+  "ago": "23시간 전"
  },
  {
-  "id": "AnkrvGtP3Ow",
-  "title": "'자금난 우려' 미국 증시 급락에..국내 증시도 '출렁' 5천100선 위협 / SBS 12시뉴스",
-  "channel": "SBS 뉴스",
-  "length": "2:19",
-  "sec": 139,
+  "id": "TuXjCzH1pSQ",
+  "title": "‘YTN 민영화 개입’ 강경성 전 차관 조사 / KBS 2026.12.12.",
+  "channel": "KBS News",
+  "length": "0:50",
+  "sec": 50,
+  "ago": "13시간 전"
+ },
+ {
+  "id": "fz9EuhyWud4",
+  "title": "전국 주유소 기름값 30주 연속 하락 / KBS 2026.12.12.",
+  "channel": "KBS News",
+  "length": "0:54",
+  "sec": 54,
   "ago": "18시간 전"
  },
  {
-  "id": "rFBJlVXGYkY",
-  "title": "코스피 1만 간다던 월가의 변심..이젠 \"4천 선마저 무너질 수도\" / SBS / 자막뉴스",
-  "channel": "SBS 뉴스",
-  "length": "2:19",
-  "sec": 139,
+  "id": "z6uXwvJTw_8",
+  "title": "민주당, 탄핵심판 본격 준비…국민의힘, 울산서 규탄대회 / KBS 2026.12.12.",
+  "channel": "KBS News",
+  "length": "1:52",
+  "sec": 112,
+  "ago": "13시간 전"
+ },
+ {
+  "id": "IJrX0pzhPMA",
+  "title": "우박에 1년 농사 ‘물거품’…농민들 “실질적 지원 필요” 호소 / KBS 2026.12.11.",
+  "channel": "KBS News",
+  "length": "2:39",
+  "sec": 159,
   "ago": "16시간 전"
  },
  {
-  "id": "P9ULHObJb08",
-  "title": "브라질서 'RM' 전시회 열렸다..현지 팬들이 기획 / 굿모닝연예 / SBS 모닝와이드",
+  "id": "RLAaji2qTEw",
+  "title": "범여권에서도 사퇴 요구..'부적합' 응답 54% / SBS",
   "channel": "SBS 뉴스",
-  "length": "0:58",
-  "sec": 58,
-  "ago": "22시간 전"
+  "length": "2:37",
+  "sec": 157,
+  "ago": "23시간 전"
  },
  {
-  "id": "1gtwSDc89xs",
-  "title": "이승기, 서울대어린이병원서 깜짝 공연..\"연말에 좋은 추억 주고자\" / 굿모닝연예 / SBS 모닝와이드",
-  "channel": "SBS 뉴스",
-  "length": "0:47",
-  "sec": 47,
-  "ago": "22시간 전"
- },
- {
-  "id": "RPPfY_BAOPc",
-  "title": "[날씨] 눈·비구름 물러나 '맑은 하늘'..토요일 다시 영하권 추위 / SBS 12시뉴스",
-  "channel": "SBS 뉴스",
-  "length": "1:01",
-  "sec": 61,
+  "id": "M5rFmKHZo8o",
+  "title": "[날씨] 당분간 심한 추위 없어…내일(13일) 밤부터 강원 산지 많은 눈 / KBS 2026.12.12.",
+  "channel": "KBS News",
+  "length": "1:11",
+  "sec": 71,
   "ago": "18시간 전"
  },
  {
-  "id": "x9FTsxUkXFE",
-  "title": "[날씨] 토요일 아침 영하권 추위..옷차림 따뜻하게 / SBS 오뉴스",
+  "id": "qy17T4RxcXA",
+  "title": "\"차라리 텃밭 가꿀 판\" 치솟는 美 채소·과일값‥금리 인상·주가 하락 도미노 오나 (2026.12.12/뉴스데스크/MBC)",
+  "channel": "MBCNEWS",
+  "length": "2:23",
+  "sec": 143,
+  "ago": "10시간 전"
+ },
+ {
+  "id": "Y13XuSSz7mc",
+  "title": "'극장골'로 기사회생‥광주, 1부 잔류 성공 (2026.12.12/뉴스데스크/MBC)",
+  "channel": "MBCNEWS",
+  "length": "1:19",
+  "sec": 79,
+  "ago": "10시간 전"
+ },
+ {
+  "id": "7SaRAvxTOvg",
+  "title": "복합형 돔구장 공모 마감‥ 대구는 어떤 강점이? (2026.12.11/뉴스데스크/대구MBC)",
+  "channel": "MBCNEWS",
+  "length": "3:10",
+  "sec": 190,
+  "ago": "15시간 전"
+ },
+ {
+  "id": "GgE0_kOxCyg",
+  "title": "[날씨] 내일 남부·제주 곳곳 비‥강원 산지 다시 많은 눈 (2026.12.12/뉴스데스크/MBC)",
+  "channel": "MBCNEWS",
+  "length": "1:12",
+  "sec": 72,
+  "ago": "9시간 전"
+ },
+ {
+  "id": "NqO3ILLB7ew",
+  "title": "이제야 초겨울‥내일 곳곳 다시 비·눈 (2026.12.12/12MBC뉴스)",
+  "channel": "MBCNEWS",
+  "length": "1:35",
+  "sec": 95,
+  "ago": "18시간 전"
+ },
+ {
+  "id": "9CWYx6xRZTY",
+  "title": "[단독] 2020년 서류에 2023년 항목이..이상한 신고서 / SBS",
+  "channel": "SBS 뉴스",
+  "length": "2:36",
+  "sec": 156,
+  "ago": "23시간 전"
+ },
+ {
+  "id": "HmOQJSc2oD0",
+  "title": "[날씨] 주말 영하권 추위..전국 대체로 맑음 / SBS",
+  "channel": "SBS 뉴스",
+  "length": "1:11",
+  "sec": 71,
+  "ago": "23시간 전"
+ },
+ {
+  "id": "hPqqKfsIvOE",
+  "title": "[날씨] 내일 오후부터 제주·남부·강원 영동 비·눈 / SBS",
   "channel": "SBS 뉴스",
   "length": "1:12",
   "sec": 72,
-  "ago": "13시간 전"
+  "ago": "15시간 전"
  },
  {
-  "id": "geP0KoRK2kg",
-  "title": "안전한 겨울 위한 '한파 종합대책'..동파 막고 취약계층 살핀다 / SBS 12시뉴스",
+  "id": "VYC2nmYjJes",
+  "title": "[단독] 코인 피해 신고하자 폭행..경찰은 '쌍방 폭행' / SBS",
   "channel": "SBS 뉴스",
-  "length": "2:22",
-  "sec": 142,
-  "ago": "18시간 전"
+  "length": "2:44",
+  "sec": 164,
+  "ago": "23시간 전"
+ },
+ {
+  "id": "z1tgNWy0yxM",
+  "title": "코스피 전 업종 하락..외국인 투매에 도로 '5천피' / SBS",
+  "channel": "SBS 뉴스",
+  "length": "2:28",
+  "sec": 148,
+  "ago": "23시간 전"
+ },
+ {
+  "id": "KY9SWILG6D0",
+  "title": "\"회장이 욕설, 지하주차장 근무 시켜\"..DL노조 갑질 제보 공개 / SBS / D리포트",
+  "channel": "SBS 뉴스",
+  "length": "2:23",
+  "sec": 143,
+  "ago": "17시간 전"
  }
 ]
